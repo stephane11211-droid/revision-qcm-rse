@@ -1,0 +1,9 @@
+RÉVISION QCM RSE — 40 QUESTIONS — V1.2 PWA
+
+1. Décompresser le ZIP sur le PC. Ouvrir index.html dans Chrome ou Edge pour un aperçu.
+2. Pour l’installation sur iPhone, héberger tous les fichiers ensemble sur un site HTTPS, comme pour les 200 questions. Sur GitHub : créer un dépôt distinct (par exemple revision-qcm-rse), importer les fichiers décompressés à sa racine, puis Settings > Pages > Deploy from a branch > main > /(root) > Save. Utiliser l’adresse HTTPS publiée. Ne pas publier un support de formation sans vérifier ses droits de diffusion.
+3. Sur iPhone : ouvrir cette adresse dans Safari, Partager > Sur l’écran d’accueil > Ajouter. Choisir Ouvrir comme app web si proposé. Ouvrir l’icône une première fois avec Internet et attendre « Prêt pour une utilisation hors connexion ». Sur Android, utiliser le menu Chrome > Installer l’application.
+4. Les 40 questions, propositions, corrections et explications sont reprises sans changement du projet Android V1.2. Les séries 10/40, la révision des erreurs, la reprise et l’historique sont conservés. Le corrigé reste non officiel ; aucune révision réglementaire nouvelle n’a été effectuée.
+5. La progression est locale à chaque appareil et chaque installation web. Elle ne se transfère pas automatiquement depuis l’APK Android. Le navigateur peut supprimer les données locales. Aucun compte n’est nécessaire.
+6. Pour tester hors ligne, ouvrir en ligne une première fois, attendre le message de confirmation, couper le réseau et rouvrir l’application.
+7. Aucune adresse publique n’est créée par ce ZIP. Google Drive peut stocker l’archive mais ne constitue pas un hébergement PWA.
